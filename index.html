@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Herbaria | Plantas de Interior • Arte Botánico • Rosales (Julio 2027) — Esquel, Patagonia</title>
+  <meta name="description" content="Catálogo botánico de Herbaria en Esquel, Patagonia Argentina. Plantas de interior seleccionadas, cuadros de arte botánico herborizado y rosales adaptados al frío (Julio 2027)." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cormorant Garamond & Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- AOS (Animate On Scroll) -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#F9F7F2',
+            bone: '#FDFCF9',
+            forest: '#2C3E2D',
+            sage: '#5E7460',
+            terracotta: '#9E6B55',
+            sand: '#E6E1D6',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Montserrat"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #F9F7F2;
+      color: #2C3E2D;
+      font-family: 'Montserrat', sans-serif;
+      background-image: radial-gradient(rgba(44, 62, 45, 0.035) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+
+    h1, h2, h3, .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .card-botanical {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+
+    .card-botanical:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 36px -14px rgba(44, 62, 45, 0.12);
+      border-color: rgba(94, 116, 96, 0.45);
+    }
+
+    .filter-btn.active {
+      background-color: #2C3E2D;
+      color: #FDFCF9;
+      border-color: #2C3E2D;
+    }
+
+    .logo-blend {
+      mix-blend-mode: multiply;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-forest selection:text-ivory">
+
+  <!-- NAVBAR -->
+  <header class="fixed top-0 left-0 right-0 z-40 bg-ivory/90 backdrop-blur-md border-b border-forest/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+      <a href="#inicio" class="flex items-center gap-3 group">
+        <img
+          src="herbaria.png"
+          alt="Emblema Herbaria"
+          class="w-10 h-10 object-contain logo-blend transition-transform duration-500 group-hover:scale-105"
+          onerror="this.style.display='none';"
+        />
+        <div class="leading-none">
+          <span class="font-editorial text-2xl sm:text-[20px] tracking-[0.22em] font-semibold text-forest block">HERBARIA</span>          
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-[11px] uppercase tracking-[0.18em] font-medium text-forest/85">
+        <a href="#catalogo" class="hover:text-terracotta transition-colors py-2">Catálogo</a>
+        <a href="#arte-botanico" class="hover:text-terracotta transition-colors py-2">Arte Botánico</a>
+        <a href="#rosales-2027" class="hover:text-terracotta transition-colors py-2">Rosales 2027</a>
+        <a href="#cuidados" class="hover:text-terracotta transition-colors py-2">Cuidados</a>
+        <a href="#contacto" class="hover:text-terracotta transition-colors py-2">Contacto</a>
+      </nav>
+     
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-bone border-b border-forest/10 px-6 py-5 space-y-3">
+      <a href="#catalogo" class="mobile-link block py-2 text-xs uppercase tracking-[0.2em] text-forest font-medium">Catálogo</a>
+      <a href="#arte-botanico" class="mobile-link block py-2 text-xs uppercase tracking-[0.2em] text-forest font-medium">Arte Botánico</a>
+      <a href="#rosales-2027" class="mobile-link block py-2 text-xs uppercase tracking-[0.2em] text-forest font-medium">Rosales 2027</a>
+      <a href="#cuidados" class="mobile-link block py-2 text-xs uppercase tracking-[0.2em] text-forest font-medium">Cuidados</a>
+      <a href="#contacto" class="mobile-link block py-2 text-xs uppercase tracking-[0.2em] text-forest font-medium">Contacto</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="inicio" class="pt-28 pb-16 sm:pt-36 sm:pb-24 px-4 sm:px-6 lg:px-8 border-b border-forest/10">
+    <div class="max-w-4xl mx-auto text-center" data-aos="fade-up" data-aos-duration="800">
+      <div class="mx-auto w-48 sm:w-60 mb-3">
+        <img
+          src="herbaria.png"
+          alt="Logo Herbaria — Monograma H con Monstera deliciosa y pimpollo de rosa"
+          class="w-full h-auto mx-auto object-contain logo-blend"
+          onerror="this.style.display='none'; document.getElementById('hero-fallback-title').classList.remove('hidden');"
+        />
+      </div>
+
+      <h1 id="hero-fallback-title" class="font-editorial text-5xl sm:text-7xl tracking-[0.24em] font-normal text-forest uppercase">
+        HERBARIA
+      </h1>
+
+      <p class="mt-2 text-xs sm:text-sm tracking-[0.24em] uppercase text-forest/90 font-medium">
+        PLANTAS DE INTERIOR &bull; ARTE BOTÁNICO &bull; ROSALES 
+      </p>
+      <div class="mt-3 flex items-center justify-center gap-4 text-[11px] sm:text-xs tracking-[0.32em] uppercase text-sage">
+        <span class="w-10 sm:w-16 h-px bg-forest/30"></span>
+        <span>ESQUEL &bull; PATAGONIA</span>
+        <span class="w-10 sm:w-16 h-px bg-forest/30"></span>
+      </div>
+
+      <p class="mt-8 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed text-forest/80 font-light">
+        Curaduría de plantas de interior resistentes adaptadas a los hogares de la cordillera, cuadros originales de flora herborizada artesanalmente en Esquel y próxima incorporación de rosales en <strong>Julio 2027</strong>.
+      </p>
+
+      <div class="mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#catalogo" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-forest text-bone text-xs uppercase tracking-[0.22em] font-medium hover:bg-sage transition-colors shadow-sm">
+          Explorar Catálogo
+        </a>
+        <a href="#cuidados" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-bone border border-forest/25 text-forest text-xs uppercase tracking-[0.2em] font-medium hover:border-forest transition-colors">
+          Guía de Cuidados en Esquel
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO -->
+  <section id="catalogo" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto" data-aos="fade-up">
+        <span class="text-[11px] uppercase tracking-[0.3em] text-terracotta font-semibold">Selección Disponible</span>
+        <h2 class="mt-2 font-editorial text-4xl sm:text-5xl text-forest font-medium">Plantas de Interior</h2>
+        <p class="mt-3 text-sm text-forest/75 leading-relaxed">
+          Precios expresados en pesos argentinos (ARS). Podés elegir cada ejemplar en <strong>planta sola</strong> (maceta de cultivo) o en presentación <strong>con maceta decorativa</strong> lista para regalar o ambientar.
+        </p>
+      </div>
+
+      <div class="mt-10 flex items-center justify-center pb-6 border-b border-forest/10" data-aos="fade-up" data-aos-delay="100">
+        <div class="flex flex-wrap items-center justify-center gap-2" role="tablist" aria-label="Filtrar catálogo por categoría">
+          <button type="button" data-filter="Todas" class="filter-btn active px-4 py-2 rounded-full border border-forest/20 text-xs uppercase tracking-[0.16em] font-medium transition-colors">
+            Todas
+          </button>
+          <button type="button" data-filter="Plantas de Interior" class="filter-btn px-4 py-2 rounded-full border border-forest/20 text-xs uppercase tracking-[0.16em] font-medium text-forest hover:border-forest transition-colors">
+            Plantas de Interior
+          </button>
+          <button type="button" data-filter="Arte Botánico" class="filter-btn px-4 py-2 rounded-full border border-forest/20 text-xs uppercase tracking-[0.16em] font-medium text-forest hover:border-forest transition-colors">
+            Arte Botánico
+          </button>
+          <button type="button" data-filter="Rosales" class="filter-btn px-4 py-2 rounded-full border border-forest/20 text-xs uppercase tracking-[0.16em] font-medium text-forest hover:border-forest transition-colors">
+            Rosales · Julio 2027
+          </button>
+        </div>
+      </div>
+
+      <div id="catalog-grid" class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+
+      <div class="mt-12 p-5 sm:p-6 rounded-2xl bg-bone border border-forest/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left" data-aos="fade-up">
+        <div class="flex items-start sm:items-center gap-3.5">
+          <div class="w-10 h-10 rounded-full bg-ivory border border-forest/15 flex items-center justify-center shrink-0 text-terracotta">
+            <i class="fa-solid fa-leaf"></i>
+          </div>
+          <div>
+            <p class="text-sm font-medium text-forest">Catálogo informativo &bull; Atención personalizada en Esquel</p>
+            <p class="text-xs text-forest/70 mt-0.5">Abrí la ficha de cada especie para leer sus cuidados adaptados al clima patagónico. Para consultas de disponibilidad o reservas, encontrá nuestro contacto al pie de página.</p>
+          </div>
+        </div>
+        <a href="#contacto" class="shrink-0 px-5 py-2.5 rounded-full border border-forest/25 text-xs uppercase tracking-[0.16em] font-medium text-forest hover:bg-forest hover:text-bone transition-colors">
+          Ir a Contacto
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTE BOTÁNICO -->
+  <section id="arte-botanico" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-bone border-t border-forest/10">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+      <div class="lg:col-span-5" data-aos="fade-right">
+        <div class="relative mx-auto max-w-sm aspect-[4/5] rounded-2xl bg-ivory p-6 sm:p-8 border border-forest/15 shadow-sm flex items-center justify-center">
+          <div class="w-full h-full border border-terracotta/45 rounded-xl bg-bone p-6 flex flex-col items-center justify-between relative">
+            <span class="text-[9px] uppercase tracking-[0.3em] text-sage">Specimina Botanica &bull; N&deg; 04</span>
+            <svg viewBox="0 0 180 220" class="w-40 h-48 text-forest" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M90 200C88 155 92 105 96 52" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+              <path d="M91 162C72 156 58 140 60 120C76 124 88 140 91 162Z" stroke="currentColor" stroke-width="1.2" fill="#F9F7F2"/>
+              <path d="M93 132C112 126 126 110 124 90C108 94 96 110 93 132Z" stroke="currentColor" stroke-width="1.2" fill="#F9F7F2"/>
+              <path d="M94 98C78 92 68 78 72 62C84 66 92 80 94 98Z" stroke="currentColor" stroke-width="1.2" fill="#F9F7F2"/>
+              <circle cx="96" cy="42" r="18" stroke="#9E6B55" stroke-width="1.3" fill="#F9F7F2"/>
+              <circle cx="96" cy="42" r="11" stroke="#9E6B55" stroke-width="1.1"/>
+              <path d="M91 42C91 39 93 37 96 37C99 37 101 39 101 42C101 45 98 46 96 46" stroke="#9E6B55" stroke-width="1.1" stroke-linecap="round"/>
+            </svg>
+            <div class="text-center border-t border-forest/15 pt-2.5 w-full">
+              <p class="font-editorial italic text-base text-forest">Rosa rubiginosa &amp; Flora Cordillerana</p>
+              <p class="text-[9px] uppercase tracking-[0.22em] text-forest/60 mt-0.5">Prensado artesanal &bull; Esquel</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7" data-aos="fade-left">
+        <span class="text-[11px] uppercase tracking-[0.3em] text-terracotta font-semibold">Piezas Únicas &amp; Herbario de Autor</span>
+        <h2 class="mt-2 font-editorial text-4xl sm:text-5xl text-forest font-medium leading-tight">
+          Arte Botánico Herborizado
+        </h2>
+        <p class="mt-5 text-sm sm:text-base text-forest/80 leading-relaxed">
+          En <strong>Herbaria</strong> rescatamos la tradición clásica de los herbarios científicos. Recolectamos, deshidratamos y prensamos flores, rosas y follaje nativo de la cordillera en Esquel para crear composiciones botánicas irrepetibles.
+        </p>
+
+        <div class="mt-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div class="p-5 rounded-xl bg-ivory border border-forest/10">
+            <h3 class="font-editorial text-xl font-semibold text-forest">Cuadros Herborizados</h3>
+            <p class="mt-1.5 text-xs text-forest/75 leading-relaxed">
+              Obras originales enmarcadas en madera natural con vidrio protector, listas para colgar. Cada pieza conserva la textura y nervadura real de la planta prensada.
+            </p>
+          </div>
+          <div class="p-5 rounded-xl bg-ivory border border-forest/10">
+            <h3 class="font-editorial text-xl font-semibold text-forest">Encargos a Medida</h3>
+            <p class="mt-1.5 text-xs text-forest/75 leading-relaxed">
+              Además de las obras en catálogo, realizamos composiciones personalizadas seleccionando especies y formatos acordes a cada espacio.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROSALES JULIO 2027 -->
+  <section id="rosales-2027" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-ivory border-y border-forest/10">
+    <div class="max-w-5xl mx-auto rounded-3xl bg-bone border border-forest/15 p-8 sm:p-12 shadow-sm" data-aos="fade-up">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+        <div class="md:col-span-4 flex justify-center">
+          <div class="w-44 h-44 rounded-full bg-ivory border border-terracotta/30 flex items-center justify-center">
+            <svg viewBox="0 0 140 140" class="w-32 h-32 text-forest" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M70 124V64" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              <path d="M70 96L64 92M70 80L76 76" stroke="#9E6B55" stroke-width="1.3" stroke-linecap="round"/>
+              <path d="M70 90C54 88 46 76 51 66C60 68 67 78 70 90Z" stroke="currentColor" stroke-width="1.4" fill="#F9F7F2"/>
+              <path d="M70 82C86 80 94 68 89 58C80 60 73 70 70 82Z" stroke="currentColor" stroke-width="1.4" fill="#F9F7F2"/>
+              <circle cx="70" cy="42" r="20" stroke="#9E6B55" stroke-width="1.6" fill="#FDFCF9"/>
+              <path d="M56 42C56 34 62 28 70 28C78 28 84 34 84 42C84 49 78 55 70 55C62 55 56 49 56 42Z" stroke="#9E6B55" stroke-width="1.3"/>
+              <path d="M62 41C62 36 65 33 70 33C75 33 78 36 78 41C78 46 75 49 70 49C66 49 63 46 63 43" stroke="#9E6B55" stroke-width="1.3" stroke-linecap="round"/>
+              <path d="M67 41C67 39 68 38 70 38C72 38 73 39 73 41C73 43 71 44 70 44" stroke="#9E6B55" stroke-width="1.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="md:col-span-8 text-center md:text-left">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-terracotta/12 text-terracotta text-[10px] uppercase tracking-[0.24em] font-semibold">
+            Próxima Incorporación &bull; Invierno 2027
+          </span>
+          <h2 class="mt-3 font-editorial text-3xl sm:text-5xl text-forest font-medium leading-tight">
+            Colección de Rosales &mdash; Lanzamiento Julio 2027
+          </h2>
+          <p class="mt-4 text-sm sm:text-base text-forest/80 leading-relaxed">
+            Aún no contamos con rosales en stock activo. Los incorporaremos en <strong>Julio 2027</strong>, aprovechando la ventana ideal del invierno patagónico para recibir ejemplares a raíz desnuda y envasados provenientes de productores especializados del Alto Valle de Río Negro, seleccionados por su alta resistencia a las heladas de Esquel.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUIDADOS EN ESQUEL -->
+  <section id="cuidados" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto" data-aos="fade-up">
+        <span class="text-[11px] uppercase tracking-[0.3em] text-terracotta font-semibold">Guía Patagónica</span>
+        <h2 class="mt-2 font-editorial text-4xl sm:text-5xl text-forest font-medium">Cuidados en Esquel</h2>
+        <p class="mt-3 text-sm text-forest/75 leading-relaxed">
+          Vivir en la cordillera tiene particularidades para las plantas de interior: inviernos fríos, calefacción encendida y aire seco. Con tres ajustes simples tus plantas van a prosperar todo el año.
+        </p>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-7">
+        <article class="p-7 rounded-2xl bg-bone border border-forest/10" data-aos="fade-up" data-aos-delay="50">
+          <div class="w-11 h-11 rounded-full bg-ivory border border-forest/15 flex items-center justify-center text-terracotta mb-5">
+            <i class="fa-solid fa-fire-flame-curved"></i>
+          </div>
+          <h3 class="font-editorial text-2xl font-semibold text-forest">Calefacción y Aire Seco</h3>
+          <p class="mt-3 text-sm text-forest/75 leading-relaxed">
+            En invierno, evitá apoyar las macetas pegadas a calefactores o estufas a leña. Agrupar las plantas entre sí o pulverizar suavemente el ambiente con agua sin cloro ayuda a compensar la sequedad del aire cordillerano.
+          </p>
+        </article>
+
+        <article class="p-7 rounded-2xl bg-bone border border-forest/10" data-aos="fade-up" data-aos-delay="120">
+          <div class="w-11 h-11 rounded-full bg-ivory border border-forest/15 flex items-center justify-center text-sage mb-5">
+            <i class="fa-regular fa-sun"></i>
+          </div>
+          <h3 class="font-editorial text-2xl font-semibold text-forest">Luz Brillante e Indirecta</h3>
+          <p class="mt-3 text-sm text-forest/75 leading-relaxed">
+            Aprovechá las ventanas luminosas orientadas al norte o este, especialmente en los días más cortos de otoño e invierno. Filtrá el sol directo del mediodía de verano con una cortina liviana para no quemar hojas.
+          </p>
+        </article>
+
+        <article class="p-7 rounded-2xl bg-bone border border-forest/10" data-aos="fade-up" data-aos-delay="190">
+          <div class="w-11 h-11 rounded-full bg-ivory border border-forest/15 flex items-center justify-center text-forest mb-5">
+            <i class="fa-solid fa-droplet"></i>
+          </div>
+          <h3 class="font-editorial text-2xl font-semibold text-forest">Riego Según Estación</h3>
+          <p class="mt-3 text-sm text-forest/75 leading-relaxed">
+            Antes de regar, tocá siempre los primeros 3 cm de sustrato. En invierno el crecimiento baja y las raíces necesitan menos agua; en especies tropicales usá agua a temperatura ambiente y pulverizá suavemente el follaje.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL DE FICHA BOTÁNICA -->
+  <div id="care-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-forest/50 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-plant-title">
+    <div class="relative w-full max-w-lg rounded-2xl bg-bone border border-forest/20 shadow-2xl overflow-hidden">
+      <div class="px-6 py-4 bg-ivory border-b border-forest/10 flex items-center justify-between">
+        <span id="modal-plant-category" class="text-[10px] uppercase tracking-[0.24em] text-terracotta font-semibold">Ficha Botánica</span>
+        <button id="close-care-modal" type="button" aria-label="Cerrar ficha de cuidados" class="w-8 h-8 rounded-full border border-forest/15 text-forest hover:bg-forest hover:text-bone transition-colors flex items-center justify-center">
+          <i class="fa-solid fa-xmark text-sm"></i>
+        </button>
+      </div>
+
+      <div class="p-6 sm:p-7 space-y-5">
+        <div>
+          <h3 id="modal-plant-title" class="font-editorial text-3xl font-semibold text-forest leading-tight">Nombre de la planta</h3>
+          <p id="modal-plant-subtitle" class="mt-1 text-xs text-sage italic"></p>
+        </div>
+
+        <p id="modal-plant-description" class="text-sm text-forest/80 leading-relaxed"></p>
+
+        <div class="p-4 rounded-xl bg-ivory border border-forest/10 space-y-2.5">
+          <span class="text-[10px] uppercase tracking-[0.2em] text-forest font-semibold block">Guía de cuidados en Esquel</span>
+          <ul id="modal-care-list" class="space-y-2 text-xs sm:text-sm text-forest/80 leading-relaxed"></ul>
+        </div>
+
+        <div id="modal-price-box" class="space-y-2.5"></div>
+
+        <div id="modal-upcoming-banner" class="hidden p-4 rounded-xl bg-ivory border border-terracotta/35 text-center">
+          <span class="text-[10px] uppercase tracking-[0.22em] text-terracotta font-semibold block">Próximamente &bull; Julio 2027</span>
+          <p class="text-xs text-forest/80 mt-1">Esta línea aún no se encuentra en stock. Se incorporará en la temporada invernal de Julio 2027.</p>
+        </div>
+
+        <div class="pt-1 flex items-center justify-between gap-3">
+          <a href="#contacto" id="modal-contact-link" class="flex-1 py-3 px-4 rounded-xl border border-forest/25 text-center text-xs uppercase tracking-[0.18em] font-medium text-forest hover:bg-forest hover:text-bone transition-colors">
+            Ir a Contacto
+          </a>
+          <button type="button" id="modal-done-btn" class="py-3 px-5 rounded-xl bg-forest text-bone text-xs uppercase tracking-[0.18em] font-medium hover:bg-sage transition-colors">
+            Cerrar
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer id="contacto" class="bg-forest text-ivory/90 pt-16 pb-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-ivory/15">
+      <div>
+        <span class="font-editorial text-3xl tracking-[0.22em] text-bone block">HERBARIA</span>
+        <p class="mt-1 text-[10px] uppercase tracking-[0.24em] text-ivory/65">
+          Plantas de Interior &bull; Arte Botánico &bull; Rosales (Julio 2027)
+        </p>
+        <p class="mt-4 text-sm text-ivory/75 leading-relaxed max-w-xs">
+          Selección botánica pensada para acompañar tus espacios en la Patagonia con calma, textura y naturaleza viva.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="font-editorial text-xl text-bone tracking-wide">Ubicación y Entregas</h3>
+        <ul class="mt-4 space-y-2.5 text-sm text-ivory/80">
+          <li class="flex items-center gap-2.5">
+            <i class="fa-solid fa-location-dot text-terracotta w-4"></i>
+            <span>Esquel, Chubut &bull; Patagonia Argentina</span>
+          </li>
+          <li class="flex items-center gap-2.5">
+            <i class="fa-regular fa-clock text-terracotta w-4"></i>
+            <span>Lunes a Sábados &bull; Entregas y retiros coordinados</span>
+          </li>
+          <li class="flex items-center gap-2.5">
+            <i class="fa-solid fa-truck-fast text-terracotta w-4"></i>
+            <span>Envíos dentro de Esquel</span>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="font-editorial text-xl text-bone tracking-wide">Contacto Directo</h3>
+        <p class="mt-3 text-sm text-ivory/75">
+          ¿Querés consultar disponibilidad de alguna planta, pedir fotos reales o coordinar una entrega en Esquel? Escribinos directamente:
+        </p>
+        <div class="mt-5 flex flex-wrap items-center gap-3">
+          <a id="footer-whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-bone text-forest text-xs uppercase tracking-[0.18em] font-semibold hover:bg-ivory transition-colors">
+            <i class="fa-brands fa-whatsapp text-base text-sage"></i>
+            Consultar por WhatsApp
+          </a>
+          <a href="https://instagram.com/herbaria.esquel" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-ivory/30 text-bone text-xs uppercase tracking-[0.18em] font-medium hover:border-bone transition-colors">
+            <i class="fa-brands fa-instagram text-base"></i>
+            @herbaria.esquel
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivory/60">
+      <p>&copy; <span id="current-year"></span> Herbaria &mdash; Esquel, Patagonia Argentina.</p>
+      <p>Catálogo informativo &bull; Consultas y reservas personalizadas.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    const WHATSAPP_NUMBER = "5491141662363";
+
+    function buildWhatsAppUrl(message) {
+      return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+    }
+
+    const PRODUCTS = [
+      {
+        id: "monstera-deliciosa",
+        name: "Costilla de Adán",
+        botanicalNote: "Monstera Deliciosa",
+        category: "Plantas de Interior",
+        hasDualPrice: true,
+        priceSolo: "$27.000",
+        priceDecor: "$36.000",        
+        light: "Luz brillante indirecta",
+        water: "Riego moderado",
+        description: "Hojas fenestradas de gran porte, resistente y protagonista de ambientes luminosos.",
+        careEsquel: [
+          "Ubicación: cerca de ventanas luminosas sin sol directo fuerte de verano.",
+          "Riego: moderado, dejando secar los primeros 3 cm de sustrato entre riegos.",
+          "Invierno en Esquel: alejarla de calefactores directos y limpiar sus hojas con paño húmedo."
+        ],
+        image: "",
+        svgType: "monstera"
+      },
+      {
+        id: "monstera-adansonii",
+        name: "Planta de Queso Suizo",
+        botanicalNote: "Monstera Adansonii",
+        category: "Plantas de Interior",
+        hasDualPrice: true,
+        priceSolo: "$21.000",
+        priceDecor: "$28.000",        
+        light: "Luz indirecta brillante",
+        water: "Riego moderado",
+        description: "Hojas fenestradas delicadas y caladas, de porte colgante o trepador ideal para bibliotecas y macetas elevadas.",
+        careEsquel: [
+          "Luz: luz indirecta brillante; tolera semisombra luminosa sin perder sus perforaciones.",
+          "Riego: moderado dejando secar la capa superior del sustrato antes de volver a regar.",
+          "Invierno en Esquel: agradecida con pulverizaciones ocasionales de agua tibia para compensar la calefacción."
+        ],
+        image: "",
+        svgType: "adansonii"
+      },
+      {
+        id: "philodendro-sanguineo",
+        name: "Philodendro Sanguíneo",
+        botanicalNote: "Philodendron erubescens",
+        category: "Plantas de Interior",
+        hasDualPrice: true,
+        priceSolo: "$19.500",
+        priceDecor: "$26.500",        
+        light: "Luz media a brillante",
+        water: "Riego moderado",
+        description: "Follaje vigoroso con tonos rojizos en sus tallos y envés, de fácil adaptación.",
+        careEsquel: [
+          "Luz: luz media a brillante filtrada por cortina.",
+          "Riego: regular en primavera/verano y más espaciado en invierno.",
+          "Invierno en Esquel: muy buena resistencia en ambientes templados lejos de corrientes de aire frío."
+        ],
+        image: "",
+        svgType: "philodendron"
+      },
+      {
+        id: "peperomia-variedades",
+        name: "Peperomia Tricolor",
+        botanicalNote: "Peperomia clusiifolia",
+        category: "Plantas de Interior",
+        hasDualPrice: true,
+        priceSolo: "$18.500",
+        priceDecor: "$25.000",        
+        light: "Luz indirecta",
+        water: "Riego espaciado",
+        description: "Hojas carnosas y compactas, perfecta para escritorios, repisas y espacios luminosos.",
+        careEsquel: [
+          "Luz: buena claridad ambiental para conservar los tonos variegados y limón.",
+          "Riego: espaciado; sus hojas almacenan agua y prefieren sustrato aireado.",
+          "Invierno en Esquel: evitar encharcamientos y regar siempre con agua a temperatura ambiente."
+        ],
+        image: "",
+        svgType: "peperomia"
+      },
+      {
+        id: "peperomia-variedades",
+        name: "Peperomia Lemon",
+        botanicalNote: "Peperomia clusiifolia",
+        category: "Plantas de Interior",
+        hasDualPrice: true,
+        priceSolo: "$18.500",
+        priceDecor: "$25.000",        
+        light: "Luz indirecta",
+        water: "Riego espaciado",
+        description: "Hojas carnosas y compactas, perfecta para escritorios, repisas y espacios luminosos.",
+        careEsquel: [
+          "Luz: buena claridad ambiental para conservar los tonos variegados y limón.",
+          "Riego: espaciado; sus hojas almacenan agua y prefieren sustrato aireado.",
+          "Invierno en Esquel: evitar encharcamientos y regar siempre con agua a temperatura ambiente."
+        ],
+        image: "",
+        svgType: "peperomia"
+      },
+     {
+        id: "calathea-triostar",
+        name: "Calathea Triostar",
+        botanicalNote: "Stromanthe sanguinea",
+        category: "Plantas de Interior",
+        hasDualPrice: true,
+        priceSolo: "$27.000",
+        priceDecor: "$36.000",
+        badge: "",
+        light: "Luz indirecta",
+        water: "Riego regular",
+        description: "Follaje ornamental con matices en verde, crema y envés rosado que se eleva por la noche y se despliega con la luz.",
+        careEsquel: [
+          "Luz: luz indirecta brillante o media; evitá el sol directo que quema las partes claras y rosadas de la hoja.",
+          "Riego: mantener el sustrato ligeramente húmedo sin encharcar, regando siempre con agua a temperatura ambiente (ideal reposada o filtrada).",
+          "Invierno en Esquel: alejarla de calefactores directos y sumar humedad ambiental con pulverizaciones suaves o bandeja con piedras y agua sin mojar la base de la maceta."
+        ],
+        image: "",
+        svgType: "calathea"
+      },
+      {
+        id: "rosales-coleccion",
+        name: "Rosales de Colección (Temporada Invernal)",
+        botanicalNote: "Producción del Alto Valle de Río Negro • Adaptados al frío",
+        category: "Rosales",
+        comingSoon: true,
+        price: "",
+        priceLabel: "Próximamente · Julio 2027",
+        badge: "Julio 2027",
+        light: "Exterior / Pleno sol",
+        water: "Riego regular en verano",
+        description: "Aún no están disponibles en stock. Los incorporaremos en Julio 2027 aprovechando la temporada invernal a raíz desnuda, con variedades rústicas adaptadas a las heladas de Esquel.",
+        careEsquel: [
+          "Disponibilidad: lanzamiento programado para Julio 2027 (temporada de invierno).",
+          "Ubicación futura: exterior a pleno sol (mínimo 6 horas diarias en primavera y verano).",
+          "Clima de Esquel: variedades seleccionadas por su rusticidad frente a heladas patagónicas."
+        ],
+        image: "",
+        svgType: "rose"
+      },
+      {
+        id: "cuadros-arte-botanico",
+        name: "Cuadros de Arte Botánico Herborizado",
+        botanicalNote: "Flora prensada artesanalmente en Esquel",
+        category: "Arte Botánico",
+        price: "",
+        priceLabel: "Enmarcado en madera y vidrio",        
+        light: "Interior (evitar sol directo)",
+        water: "Libre de mantenimiento",
+        description: "Composiciones originales con flores y hojas naturales prensadas artesanalmente en Esquel.",
+        careEsquel: [
+          "Ubicación: paredes interiores sin incidencia directa del sol para preservar los pigmentos naturales.",
+          "Conservación: evitar ambientes con vapor excesivo directo.",
+          "Pedidos: piezas únicas en stock o encargos personalizados."
+        ],
+        image: "",
+        svgType: "frame"
+      }
+    ];
+
+    function getBotanicalPlaceholderSVG(type) {
+      const svgs = {
+        monstera: `<svg viewBox="0 0 120 120" class="w-24 h-24 text-forest" fill="none"><path d="M60 102C60 84 60 66 60 48" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M60 72C40 72 26 56 30 36C34 20 50 14 60 24C70 14 86 20 90 36C94 56 80 72 60 72Z" fill="#2C3E2D" fill-opacity="0.1" stroke="currentColor" stroke-width="1.6"/><path d="M60 25V68M45 36L56 42M75 36L64 42M41 50L55 54M79 50L65 54" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>`,
+        adansonii: `<svg viewBox="0 0 120 120" class="w-24 h-24 text-forest" fill="none"><path d="M52 102C54 84 56 68 58 54" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M58 56C47 50 42 36 47 24C51 16 58 14 64 21C70 28 69 44 58 56Z" fill="#5E7460" fill-opacity="0.14" stroke="currentColor" stroke-width="1.5"/><ellipse cx="54" cy="31" rx="2.3" ry="3.4" fill="#F9F7F2" stroke="currentColor" stroke-width="1.1"/><ellipse cx="60" cy="39" rx="2.2" ry="3.2" fill="#F9F7F2" stroke="currentColor" stroke-width="1.1"/><path d="M56 72C68 62 82 60 88 68C93 74 87 84 74 84C65 84 59 78 56 72Z" fill="#2C3E2D" fill-opacity="0.09" stroke="currentColor" stroke-width="1.5"/><ellipse cx="73" cy="71" rx="3" ry="2" fill="#F9F7F2" stroke="currentColor" stroke-width="1.1"/><ellipse cx="81" cy="76" rx="2.5" ry="1.8" fill="#F9F7F2" stroke="currentColor" stroke-width="1.1"/><path d="M54 80C41 72 28 73 24 81C21 88 29 96 41 93C48 91 52 85 54 80Z" fill="#2C3E2D" fill-opacity="0.09" stroke="currentColor" stroke-width="1.5"/><ellipse cx="37" cy="82" rx="2.7" ry="1.9" fill="#F9F7F2" stroke="currentColor" stroke-width="1.1"/></svg>`,
+        philodendron: `<svg viewBox="0 0 120 120" class="w-24 h-24 text-forest" fill="none"><path d="M60 102C60 78 58 56 60 34" stroke="#9E6B55" stroke-width="1.7" stroke-linecap="round"/><path d="M60 32C44 32 34 48 40 66C45 80 56 88 60 92C64 88 75 80 80 66C86 48 76 32 60 32Z" fill="#2C3E2D" fill-opacity="0.09" stroke="currentColor" stroke-width="1.6"/><path d="M60 34V88M60 52L47 45M60 66L73 58" stroke="#9E6B55" stroke-width="1.2" stroke-linecap="round"/></svg>`,
+        peperomia: `<svg viewBox="0 0 120 120" class="w-24 h-24 text-forest" fill="none"><path d="M60 100V56M60 82L42 64M60 76L78 58" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><ellipse cx="60" cy="40" rx="14" ry="18" fill="#5E7460" fill-opacity="0.16" stroke="currentColor" stroke-width="1.5"/><ellipse cx="37" cy="56" rx="12" ry="15" transform="rotate(-25 37 56)" fill="#2C3E2D" fill-opacity="0.08" stroke="currentColor" stroke-width="1.5"/><ellipse cx="83" cy="52" rx="12" ry="15" transform="rotate(25 83 52)" fill="#2C3E2D" fill-opacity="0.08" stroke="currentColor" stroke-width="1.5"/></svg>`,
+        syngonium: `<svg viewBox="0 0 120 120" class="w-24 h-24 text-forest" fill="none"><path d="M60 102V60" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M60 24C48 34 36 46 38 56C40 63 49 60 55 54L60 76L65 54C71 60 80 63 82 56C84 46 72 34 60 24Z" fill="#2C3E2D" fill-opacity="0.09" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M60 28V72M60 44L47 50M60 44L73 50" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>`,
+        cordatum: `<svg viewBox="0 0 120 120" class="w-24 h-24 text-forest" fill="none"><path d="M46 22C54 46 66 72 74 98" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M53 40C38 36 30 48 38 60C44 68 53 66 56 62" fill="#5E7460" fill-opacity="0.18" stroke="currentColor" stroke-width="1.5"/><path d="M66 64C81 60 89 72 81 84C75 92 66 90 63 86" fill="#2C3E2D" fill-opacity="0.09" stroke="currentColor" stroke-width="1.5"/></svg>`,
+        rose: `<svg viewBox="0 0 120 120" class="w-24 h-24 text-forest" fill="none"><path d="M60 102V56" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M60 78C46 76 40 66 44 58C52 60 58 68 60 78Z" stroke="currentColor" stroke-width="1.4"/><path d="M60 70C74 68 80 58 76 50C68 52 62 60 60 70Z" stroke="currentColor" stroke-width="1.4"/><circle cx="60" cy="38" r="16" stroke="#9E6B55" stroke-width="1.6" fill="#9E6B55" fill-opacity="0.08"/><path d="M53 38C53 34 56 31 60 31C64 31 67 34 67 38C67 42 64 45 60 45C57 45 55 43 55 40" stroke="#9E6B55" stroke-width="1.4" stroke-linecap="round"/></svg>`,
+        frame: `<svg viewBox="0 0 120 120" class="w-24 h-24 text-forest" fill="none"><rect x="28" y="18" width="64" height="84" rx="4" stroke="#9E6B55" stroke-width="1.6" fill="#FDFCF9"/><rect x="34" y="24" width="52" height="72" stroke="currentColor" stroke-width="0.9" stroke-opacity="0.4"/><path d="M60 86V42M60 68L48 56M60 58L72 46" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="60" cy="38" r="6" stroke="#9E6B55" stroke-width="1.4"/></svg>`
+      };
+      return svgs[type] || svgs.monstera;
+    }
+
+    let activeCategory = "Todas";
+
+    function openCareModal(productId) {
+      const product = PRODUCTS.find((p) => p.id === productId);
+      if (!product) return;
+
+      document.getElementById("modal-plant-category").textContent = product.category;
+      document.getElementById("modal-plant-title").textContent = product.name;
+      document.getElementById("modal-plant-subtitle").textContent = product.botanicalNote || "";
+      document.getElementById("modal-plant-description").textContent = product.description;
+
+      const priceBox = document.getElementById("modal-price-box");
+      const upcomingBanner = document.getElementById("modal-upcoming-banner");
+
+      if (product.comingSoon) {
+        priceBox.classList.add("hidden");
+        upcomingBanner.classList.remove("hidden");
+      } else {
+        priceBox.classList.remove("hidden");
+        upcomingBanner.classList.add("hidden");
+
+        if (product.hasDualPrice) {
+          priceBox.innerHTML = `
+            <div class="grid grid-cols-2 gap-3">
+              <div class="p-3.5 rounded-xl bg-ivory border border-forest/15">
+                <span class="text-[10px] uppercase tracking-[0.16em] text-forest/65 font-medium block">Planta sola</span>
+                <span class="font-editorial text-2xl font-semibold text-forest mt-0.5 block">${product.priceSolo}</span>
+              </div>
+              <div class="p-3.5 rounded-xl bg-ivory border border-terracotta/35">
+                <span class="text-[10px] uppercase tracking-[0.16em] text-terracotta font-semibold block">Con maceta decorativa</span>
+                <span class="font-editorial text-2xl font-semibold text-forest mt-0.5 block">${product.priceDecor}</span>
+              </div>
+            </div>
+          `;
+        } else {
+          priceBox.innerHTML = `
+            <div class="p-4 rounded-xl bg-ivory border border-forest/15 flex items-center justify-between">
+              <span class="text-[11px] uppercase tracking-[0.18em] text-forest/70 font-medium">${product.priceLabel || "Valor de catálogo"}</span>
+              <span class="font-editorial text-3xl font-semibold text-forest">${product.price}</span>
+            </div>
+          `;
+        }
+      }
+
+      const careList = document.getElementById("modal-care-list");
+      careList.innerHTML = (product.careEsquel || [])
+        .map((tip) => `<li class="flex items-start gap-2"><span class="text-terracotta mt-1">&bull;</span><span>${tip}</span></li>`)
+        .join("");
+
+      const modal = document.getElementById("care-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeCareModal() {
+      const modal = document.getElementById("care-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById("catalog-grid");
+      const filtered = activeCategory === "Todas"
+        ? PRODUCTS
+        : PRODUCTS.filter((item) => item.category === activeCategory);
+
+      grid.innerHTML = filtered.map((product) => {
+        let priceHTML = "";
+        if (product.comingSoon) {
+          priceHTML = `
+            <div class="p-3.5 rounded-xl bg-ivory border border-terracotta/30 text-center">
+              <span class="text-[10px] uppercase tracking-[0.22em] text-terracotta font-semibold block">Próximamente &bull; Julio 2027</span>
+              <span class="text-xs text-forest/75 mt-1 block">Incorporación en temporada invernal patagónica</span>
+            </div>`;
+        } else if (product.hasDualPrice) {
+          priceHTML = `
+            <div class="grid grid-cols-2 gap-2.5">
+              <div class="p-3 rounded-xl bg-ivory border border-forest/12">
+                <span class="text-[9px] uppercase tracking-[0.14em] text-forest/65 font-medium block">Planta sola</span>
+                <span class="font-editorial text-2xl font-semibold text-forest mt-0.5 block">${product.priceSolo}</span>
+              </div>
+              <div class="p-3 rounded-xl bg-ivory border border-terracotta/30">
+                <span class="text-[9px] uppercase tracking-[0.14em] text-terracotta font-semibold block">Con maceta decorativa</span>
+                <span class="font-editorial text-2xl font-semibold text-forest mt-0.5 block">${product.priceDecor}</span>
+              </div>
+            </div>`;
+        } else {
+          priceHTML = `
+            <div class="p-3.5 rounded-xl bg-ivory border border-forest/12 flex items-center justify-between">
+              <span class="text-[10px] uppercase tracking-[0.16em] text-forest/65 font-medium">${product.priceLabel || "Presentación completa"}</span>
+              <span class="font-editorial text-2xl font-semibold text-forest">${product.price}</span>
+            </div>`;
+        }
+
+        const mediaBlock = product.image
+          ? `<img src="${product.image}" alt="${product.name}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="w-full h-full object-cover" />
+             <div class="hidden w-full h-full items-center justify-center flex-col gap-2 bg-ivory/80">${getBotanicalPlaceholderSVG(product.svgType)}</div>`
+          : `<div class="w-full h-full flex items-center justify-center flex-col gap-2 bg-ivory/75">
+               ${getBotanicalPlaceholderSVG(product.svgType)}
+               <span class="text-[9px] uppercase tracking-[0.24em] text-forest/45">Ilustración Botánica &bull; Herbaria</span>
+             </div>`;
+
+        return `
+          <article class="card-botanical rounded-2xl bg-bone border border-forest/12 overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="relative h-56 border-b border-forest/10 overflow-hidden">
+                ${mediaBlock}
+                <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-bone/95 backdrop-blur-sm border border-forest/15 text-[10px] uppercase tracking-[0.18em] font-medium text-forest">
+                  ${product.category}
+                </span>
+                ${product.badge ? `
+                  <span class="absolute top-3.5 right-3.5 px-2.5 py-1 rounded-full ${product.comingSoon ? 'bg-terracotta text-bone' : 'bg-forest text-bone'} text-[10px] uppercase tracking-[0.16em] font-medium">
+                    ${product.badge}
+                  </span>` : ""}
+              </div>
+
+              <div class="p-6">
+                <h3 class="font-editorial text-2xl font-semibold text-forest leading-snug">
+                  ${product.name}
+                </h3>
+                ${product.botanicalNote ? `<p class="text-[11px] text-sage italic mt-0.5">${product.botanicalNote}</p>` : ""}
+                <p class="mt-2.5 text-xs sm:text-sm text-forest/75 leading-relaxed">
+                  ${product.description}
+                </p>
+
+                <div class="mt-4 pt-3.5 border-t border-forest/10 flex items-center justify-between text-[11px] text-sage">
+                  <span class="inline-flex items-center gap-1.5">
+                    <i class="fa-regular fa-sun text-terracotta"></i>
+                    ${product.light}
+                  </span>
+                  <span class="inline-flex items-center gap-1.5">
+                    <i class="fa-solid fa-droplet text-forest/70"></i>
+                    ${product.water}
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="px-6 pb-6 pt-1 space-y-3.5">
+              ${priceHTML}
+              <button type="button" data-care-id="${product.id}" class="open-care-btn w-full py-3 px-4 rounded-xl border border-forest/25 bg-bone text-forest text-xs uppercase tracking-[0.18em] font-medium hover:bg-forest hover:text-bone transition-colors inline-flex items-center justify-center gap-2">
+                <i class="fa-solid fa-book-open text-xs"></i>
+                Ver ficha y cuidados
+              </button>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      document.querySelectorAll(".open-care-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          openCareModal(btn.getAttribute("data-care-id"));
+        });
+      });
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      AOS.init({
+        once: true,
+        offset: 50,
+        duration: 700,
+      });
+
+      document.getElementById("current-year").textContent = new Date().getFullYear();
+
+      const generalMsg = "Hola Herbaria! Vengo desde su catálogo web y me gustaría hacer una consulta.";
+      document.getElementById("footer-whatsapp-btn").href = buildWhatsAppUrl(generalMsg);
+
+      renderCatalog();
+
+      document.querySelectorAll(".filter-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".filter-btn").forEach((b) => {
+            b.classList.remove("active");
+            b.classList.add("text-forest");
+          });
+          btn.classList.add("active");
+          btn.classList.remove("text-forest");
+          activeCategory = btn.getAttribute("data-filter");
+          renderCatalog();
+        });
+      });
+
+      const mobileBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      mobileBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+      document.querySelectorAll(".mobile-link").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.add("hidden");
+        });
+      });
+
+      document.getElementById("close-care-modal").addEventListener("click", closeCareModal);
+      document.getElementById("modal-done-btn").addEventListener("click", closeCareModal);
+      document.getElementById("modal-contact-link").addEventListener("click", closeCareModal);
+      document.getElementById("care-modal").addEventListener("click", (e) => {
+        if (e.target.id === "care-modal") closeCareModal();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeCareModal();
+      });
+    });
+  </script>
+</body>
+</html>
