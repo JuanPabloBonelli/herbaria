@@ -88,7 +88,7 @@
           onerror="this.style.display='none';"
         />
         <div class="leading-none">
-          <span class="font-editorial text-2xl sm:text-[20px] tracking-[0.22em] font-semibold text-forest block">HERBARIA</span>          
+          <span class="font-editorial text-2xl sm:text-[20px] tracking-[0.22em] font-semibold text-forest block">HERBARIA</span>
         </div>
       </a>
 
@@ -99,7 +99,13 @@
         <a href="#cuidados" class="hover:text-terracotta transition-colors py-2">Cuidados</a>
         <a href="#contacto" class="hover:text-terracotta transition-colors py-2">Contacto</a>
       </nav>
-     
+
+      <!-- Botón Menú Móvil -->
+      <div class="flex items-center md:hidden">
+        <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" class="p-2.5 rounded-xl border border-forest/15 text-forest hover:bg-bone transition-colors">
+          <i class="fa-solid fa-bars text-base"></i>
+        </button>
+      </div>
     </div>
 
     <div id="mobile-menu" class="hidden md:hidden bg-bone border-b border-forest/10 px-6 py-5 space-y-3">
@@ -128,7 +134,7 @@
       </h1>
 
       <p class="mt-2 text-xs sm:text-sm tracking-[0.24em] uppercase text-forest/90 font-medium">
-        PLANTAS DE INTERIOR &bull; ARTE BOTÁNICO &bull; ROSALES 
+        PLANTAS DE INTERIOR &bull; ARTE BOTÁNICO &bull; ROSALES
       </p>
       <div class="mt-3 flex items-center justify-center gap-4 text-[11px] sm:text-xs tracking-[0.32em] uppercase text-sage">
         <span class="w-10 sm:w-16 h-px bg-forest/30"></span>
@@ -201,7 +207,7 @@
   <!-- ARTE BOTÁNICO -->
   <section id="arte-botanico" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-bone border-t border-forest/10">
     <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-      <div class="lg:col-span-5" data-aos="fade-right">
+      <div class="order-2 lg:order-1 lg:col-span-5" data-aos="fade-right">
         <div class="relative mx-auto max-w-sm aspect-[4/5] rounded-2xl bg-ivory p-6 sm:p-8 border border-forest/15 shadow-sm flex items-center justify-center">
           <div class="w-full h-full border border-terracotta/45 rounded-xl bg-bone p-6 flex flex-col items-center justify-between relative">
             <span class="text-[9px] uppercase tracking-[0.3em] text-sage">Specimina Botanica &bull; N&deg; 04</span>
@@ -222,7 +228,7 @@
         </div>
       </div>
 
-      <div class="lg:col-span-7" data-aos="fade-left">
+      <div class="order-1 lg:order-2 lg:col-span-7" data-aos="fade-left">
         <span class="text-[11px] uppercase tracking-[0.3em] text-terracotta font-semibold">Piezas Únicas &amp; Herbario de Autor</span>
         <h2 class="mt-2 font-editorial text-4xl sm:text-5xl text-forest font-medium leading-tight">
           Arte Botánico Herborizado
@@ -333,7 +339,7 @@
     <div class="relative w-full max-w-lg rounded-2xl bg-bone border border-forest/20 shadow-2xl overflow-hidden">
       <div class="px-6 py-4 bg-ivory border-b border-forest/10 flex items-center justify-between">
         <span id="modal-plant-category" class="text-[10px] uppercase tracking-[0.24em] text-terracotta font-semibold">Ficha Botánica</span>
-        <button id="close-care-modal" type="button" aria-label="Cerrar ficha de cuidados" class="w-8 h-8 rounded-full border border-forest/15 text-forest hover:bg-forest hover:text-bone transition-colors flex items-center justify-center">
+        <button id="close-care-modal" type="button" aria-label="Cerrar ficha de cuidados" class="w-8 h-8 rounded-full border border-forest/15 text-forest hover:bg-forest hover:text-bone transition-colors flex items-center justify-center cursor-pointer">
           <i class="fa-solid fa-xmark text-sm"></i>
         </button>
       </div>
@@ -362,7 +368,7 @@
           <a href="#contacto" id="modal-contact-link" class="flex-1 py-3 px-4 rounded-xl border border-forest/25 text-center text-xs uppercase tracking-[0.18em] font-medium text-forest hover:bg-forest hover:text-bone transition-colors">
             Ir a Contacto
           </a>
-          <button type="button" id="modal-done-btn" class="py-3 px-5 rounded-xl bg-forest text-bone text-xs uppercase tracking-[0.18em] font-medium hover:bg-sage transition-colors">
+          <button type="button" id="modal-done-btn" class="py-3 px-5 rounded-xl bg-forest text-bone text-xs uppercase tracking-[0.18em] font-medium hover:bg-sage transition-colors cursor-pointer">
             Cerrar
           </button>
         </div>
@@ -441,7 +447,7 @@
         category: "Plantas de Interior",
         hasDualPrice: true,
         priceSolo: "$27.000",
-        priceDecor: "$36.000",        
+        priceDecor: "$36.000",
         light: "Luz brillante indirecta",
         water: "Riego moderado",
         description: "Hojas fenestradas de gran porte, resistente y protagonista de ambientes luminosos.",
@@ -460,7 +466,7 @@
         category: "Plantas de Interior",
         hasDualPrice: true,
         priceSolo: "$21.000",
-        priceDecor: "$28.000",        
+        priceDecor: "$28.000",
         light: "Luz indirecta brillante",
         water: "Riego moderado",
         description: "Hojas fenestradas delicadas y caladas, de porte colgante o trepador ideal para bibliotecas y macetas elevadas.",
@@ -479,7 +485,7 @@
         category: "Plantas de Interior",
         hasDualPrice: true,
         priceSolo: "$19.500",
-        priceDecor: "$26.500",        
+        priceDecor: "$26.500",
         light: "Luz media a brillante",
         water: "Riego moderado",
         description: "Follaje vigoroso con tonos rojizos en sus tallos y envés, de fácil adaptación.",
@@ -492,13 +498,13 @@
         svgType: "philodendron"
       },
       {
-        id: "peperomia-variedades",
+        id: "peperomia-tricolor",
         name: "Peperomia Tricolor",
         botanicalNote: "Peperomia clusiifolia",
         category: "Plantas de Interior",
         hasDualPrice: true,
         priceSolo: "$18.500",
-        priceDecor: "$25.000",        
+        priceDecor: "$25.000",
         light: "Luz indirecta",
         water: "Riego espaciado",
         description: "Hojas carnosas y compactas, perfecta para escritorios, repisas y espacios luminosos.",
@@ -511,13 +517,13 @@
         svgType: "peperomia"
       },
       {
-        id: "peperomia-variedades",
+        id: "peperomia-lemon",
         name: "Peperomia Lemon",
         botanicalNote: "Peperomia clusiifolia",
         category: "Plantas de Interior",
         hasDualPrice: true,
         priceSolo: "$18.500",
-        priceDecor: "$25.000",        
+        priceDecor: "$25.000",
         light: "Luz indirecta",
         water: "Riego espaciado",
         description: "Hojas carnosas y compactas, perfecta para escritorios, repisas y espacios luminosos.",
@@ -529,7 +535,7 @@
         image: "",
         svgType: "peperomia"
       },
-     {
+      {
         id: "calathea-triostar",
         name: "Calathea Triostar",
         botanicalNote: "Stromanthe sanguinea",
@@ -575,7 +581,7 @@
         botanicalNote: "Flora prensada artesanalmente en Esquel",
         category: "Arte Botánico",
         price: "",
-        priceLabel: "Enmarcado en madera y vidrio",        
+        priceLabel: "Enmarcado en madera y vidrio",
         light: "Interior (evitar sol directo)",
         water: "Libre de mantenimiento",
         description: "Composiciones originales con flores y hojas naturales prensadas artesanalmente en Esquel.",
@@ -637,11 +643,18 @@
               </div>
             </div>
           `;
-        } else {
+        } else if (product.price) {
           priceBox.innerHTML = `
             <div class="p-4 rounded-xl bg-ivory border border-forest/15 flex items-center justify-between">
               <span class="text-[11px] uppercase tracking-[0.18em] text-forest/70 font-medium">${product.priceLabel || "Valor de catálogo"}</span>
               <span class="font-editorial text-3xl font-semibold text-forest">${product.price}</span>
+            </div>
+          `;
+        } else {
+          priceBox.innerHTML = `
+            <div class="p-4 rounded-xl bg-ivory border border-forest/15">
+              <span class="text-[11px] uppercase tracking-[0.18em] text-forest/70 font-medium block">${product.priceLabel || "Consulta personalizada"}</span>
+              <span class="text-xs text-forest/75 mt-1 block">Consultá disponibilidad y valores por WhatsApp o Instagram.</span>
             </div>
           `;
         }
@@ -659,12 +672,15 @@
 
     function closeCareModal() {
       const modal = document.getElementById("care-modal");
+      if (!modal) return;
       modal.classList.add("hidden");
       modal.classList.remove("flex");
     }
 
     function renderCatalog() {
       const grid = document.getElementById("catalog-grid");
+      if (!grid) return;
+
       const filtered = activeCategory === "Todas"
         ? PRODUCTS
         : PRODUCTS.filter((item) => item.category === activeCategory);
@@ -689,11 +705,17 @@
                 <span class="font-editorial text-2xl font-semibold text-forest mt-0.5 block">${product.priceDecor}</span>
               </div>
             </div>`;
-        } else {
+        } else if (product.price) {
           priceHTML = `
             <div class="p-3.5 rounded-xl bg-ivory border border-forest/12 flex items-center justify-between">
               <span class="text-[10px] uppercase tracking-[0.16em] text-forest/65 font-medium">${product.priceLabel || "Presentación completa"}</span>
               <span class="font-editorial text-2xl font-semibold text-forest">${product.price}</span>
+            </div>`;
+        } else {
+          priceHTML = `
+            <div class="p-3.5 rounded-xl bg-ivory border border-forest/12">
+              <span class="text-[10px] uppercase tracking-[0.16em] text-forest/65 font-medium block">${product.priceLabel || "Presentación"}</span>
+              <span class="text-xs text-forest/75 mt-0.5 block">Consultar valor según obra o encargo</span>
             </div>`;
         }
 
@@ -743,7 +765,7 @@
 
             <div class="px-6 pb-6 pt-1 space-y-3.5">
               ${priceHTML}
-              <button type="button" data-care-id="${product.id}" class="open-care-btn w-full py-3 px-4 rounded-xl border border-forest/25 bg-bone text-forest text-xs uppercase tracking-[0.18em] font-medium hover:bg-forest hover:text-bone transition-colors inline-flex items-center justify-center gap-2">
+              <button type="button" data-care-id="${product.id}" class="open-care-btn w-full py-3 px-4 rounded-xl border border-forest/25 bg-bone text-forest text-xs uppercase tracking-[0.18em] font-medium hover:bg-forest hover:text-bone transition-colors inline-flex items-center justify-center gap-2 cursor-pointer">
                 <i class="fa-solid fa-book-open text-xs"></i>
                 Ver ficha y cuidados
               </button>
@@ -751,25 +773,61 @@
           </article>
         `;
       }).join("");
-
-      document.querySelectorAll(".open-care-btn").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          openCareModal(btn.getAttribute("data-care-id"));
-        });
-      });
     }
 
-    document.addEventListener("DOMContentLoaded", () => {
-      AOS.init({
-        once: true,
-        offset: 50,
-        duration: 700,
-      });
+    // Delegación global de clics para abrir/cerrar modal y menú móvil
+    document.addEventListener("click", (e) => {
+      const careBtn = e.target.closest(".open-care-btn");
+      if (careBtn) {
+        openCareModal(careBtn.getAttribute("data-care-id"));
+        return;
+      }
 
-      document.getElementById("current-year").textContent = new Date().getFullYear();
+      if (
+        e.target.closest("#close-care-modal") ||
+        e.target.closest("#modal-done-btn") ||
+        e.target.closest("#modal-contact-link") ||
+        e.target.id === "care-modal"
+      ) {
+        closeCareModal();
+        return;
+      }
 
-      const generalMsg = "Hola Herbaria! Vengo desde su catálogo web y me gustaría hacer una consulta.";
-      document.getElementById("footer-whatsapp-btn").href = buildWhatsAppUrl(generalMsg);
+      const mobileBtn = e.target.closest("#mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      if (mobileBtn && mobileMenu) {
+        const isHidden = mobileMenu.classList.toggle("hidden");
+        mobileBtn.setAttribute("aria-expanded", String(!isHidden));
+        return;
+      }
+
+      if (e.target.closest(".mobile-link") && mobileMenu) {
+        mobileMenu.classList.add("hidden");
+        if (mobileBtn) mobileBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeCareModal();
+    });
+
+    function initApp() {
+      if (typeof AOS !== "undefined") {
+        AOS.init({
+          once: true,
+          offset: 50,
+          duration: 700,
+        });
+      }
+
+      const yearEl = document.getElementById("current-year");
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      const waBtn = document.getElementById("footer-whatsapp-btn");
+      if (waBtn) {
+        const generalMsg = "Hola Herbaria! Vengo desde su catálogo web y me gustaría hacer una consulta.";
+        waBtn.href = buildWhatsAppUrl(generalMsg);
+      }
 
       renderCatalog();
 
@@ -785,28 +843,13 @@
           renderCatalog();
         });
       });
+    }
 
-      const mobileBtn = document.getElementById("mobile-menu-btn");
-      const mobileMenu = document.getElementById("mobile-menu");
-      mobileBtn.addEventListener("click", () => {
-        mobileMenu.classList.toggle("hidden");
-      });
-      document.querySelectorAll(".mobile-link").forEach((link) => {
-        link.addEventListener("click", () => {
-          mobileMenu.classList.add("hidden");
-        });
-      });
-
-      document.getElementById("close-care-modal").addEventListener("click", closeCareModal);
-      document.getElementById("modal-done-btn").addEventListener("click", closeCareModal);
-      document.getElementById("modal-contact-link").addEventListener("click", closeCareModal);
-      document.getElementById("care-modal").addEventListener("click", (e) => {
-        if (e.target.id === "care-modal") closeCareModal();
-      });
-      document.addEventListener("keydown", (e) => {
-        if (e.key === "Escape") closeCareModal();
-      });
-    });
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", initApp);
+    } else {
+      initApp();
+    }
   </script>
 </body>
 </html>
